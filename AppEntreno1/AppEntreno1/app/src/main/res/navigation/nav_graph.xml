@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/splashFragment">
+
+    <!-- 1) SplashFragment -->
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="com.example.appentreno1.ui.splash.SplashFragment"
+        android:label="Splash"
+        tools:layout="@layout/fragment_splash">
+        <action
+            android:id="@+id/action_splash_to_register"
+            app:destination="@id/registerAuthFragment"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_splash_to_rutinasFragment"
+            app:destination="@id/rutinasFragment"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- 2) RegisterAuthFragment -->
+    <fragment
+        android:id="@+id/registerAuthFragment"
+        android:name="com.example.appentreno1.auth.RegisterAuthFragment"
+        android:label="Crear Cuenta"
+        tools:layout="@layout/fragment_register_auth">
+        <action
+            android:id="@+id/action_registerAuth_to_rutinasFragment"
+            app:destination="@id/rutinasFragment"
+            app:popUpTo="@id/registerAuthFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- 3) RutinasFragment -->
+    <fragment
+        android:id="@+id/rutinasFragment"
+        android:name="com.example.appentreno1.ui.entrenamiento.RutinasFragment"
+        android:label="@string/mis_rutinas_titulo"
+        tools:layout="@layout/fragment_rutinas">
+        <action
+            android:id="@+id/action_rutinas_to_dias"
+            app:destination="@id/diasFragment" />
+        <action
+            android:id="@+id/action_rutinas_to_nutricionFragment"
+            app:destination="@id/nutricionFragment" />
+        <action
+            android:id="@+id/action_rutinas_to_actividadFisicaFragment"
+            app:destination="@id/actividadFisicaFragment" />
+    </fragment>
+
+    <!-- 4) DiasFragment (recibe rutinaId: Long) -->
+    <fragment
+        android:id="@+id/diasFragment"
+        android:name="com.example.appentreno1.ui.entrenamiento.DiasFragment"
+        android:label="@string/dias_rutina_titulo"
+        tools:layout="@layout/fragment_dias">
+        <!-- argumento rutinaId -->
+        <argument
+            android:name="rutinaId"
+            app:argType="long" />
+        <action
+            android:id="@+id/action_dias_to_ejercicios"
+            app:destination="@id/ejerciciosFragment" />
+    </fragment>
+
+    <!-- 5) EjerciciosFragment (recibe diaId: Long) -->
+    <fragment
+        android:id="@+id/ejerciciosFragment"
+        android:name="com.example.appentreno1.ui.entrenamiento.EjerciciosFragment"
+        android:label="@string/ejercicios_titulo"
+        tools:layout="@layout/fragment_ejercicios">
+        <!-- argumento diaId -->
+        <argument
+            android:name="diaId"
+            app:argType="long" />
+
+        <!-- Desde EjerciciosFragment → SeriesFragment -->
+        <action
+            android:id="@+id/action_ejercicios_to_series"
+            app:destination="@id/seriesFragment" />
+
+        <!-- Desde EjerciciosFragment → AnalisisTecnicaFragment -->
+        <action
+            android:id="@+id/action_ejercicios_to_analisis"
+            app:destination="@id/analisisTecnicaFragment" />
+
+        <!-- (Opcional) Desde Ejercicios → NutricionFragment -->
+        <action
+            android:id="@+id/action_ejercicios_to_nutricionFragment"
+            app:destination="@id/nutricionFragment" />
+
+        <!-- (Opcional) Desde Ejercicios → ActividadFisicaFragment -->
+        <action
+            android:id="@+id/action_ejercicios_to_actividadFisicaFragment"
+            app:destination="@id/actividadFisicaFragment" />
+
+        <!-- Acción desde EjerciciosFragment a DetalleEjercicioFragment -->
+        <action
+            android:id="@+id/action_ejercicios_to_detalleEjercicio"
+            app:destination="@id/detalleEjercicioFragment" />
+    </fragment>
+
+    <!-- 6) SeriesFragment (recibe ejercicioId: Long y diaId: Long) -->
+    <fragment
+        android:id="@+id/seriesFragment"
+        android:name="com.example.appentreno1.ui.entrenamiento.SeriesFragment"
+        android:label="@string/series_titulo"
+        tools:layout="@layout/fragment_series">
+        <!-- argumento ejercicioId -->
+        <argument
+            android:name="ejercicioId"
+            app:argType="long" />
+        <!-- argumento diaId -->
+        <argument
+            android:name="diaId"
+            app:argType="long" />
+    </fragment>
+
+    <!-- 7) AnalisisTecnicaFragment -->
+    <fragment
+        android:id="@+id/analisisTecnicaFragment"
+        android:name="com.example.appentreno1.ui.entrenamiento.AnalisisTecnicaFragment"
+        android:label="@string/analizar_tecnica_titulo"
+        tools:layout="@layout/fragment_analisis_tecnica" />
+
+    <!-- 8) NutricionFragment -->
+    <fragment
+        android:id="@+id/nutricionFragment"
+        android:name="com.example.appentreno1.ui.nutricion.NutricionFragment"
+        android:label="Nutrición"
+        tools:layout="@layout/fragment_nutricion">
+        <action
+            android:id="@+id/action_nutricionFragment_to_comidasFragment"
+            app:destination="@id/comidasFragment" />
+    </fragment>
+
+    <!-- 9) ComidasFragment -->
+    <fragment
+        android:id="@+id/comidasFragment"
+        android:name="com.example.appentreno1.ui.nutricion.ComidasFragment"
+        android:label="Historial de Comidas"
+        tools:layout="@layout/fragment_comidas" />
+
+    <!-- 10) ActividadFisicaFragment -->
+    <fragment
+        android:id="@+id/actividadFisicaFragment"
+        android:name="com.example.appentreno1.ui.entrenamiento.ActividadFisicaFragment"
+        android:label="Actividad Física"
+        tools:layout="@layout/fragment_resumen_actividad">
+        <action
+            android:id="@+id/action_actividadFisicaFragment_to_gestionCuentaFragment"
+            app:destination="@id/gestionCuentaFragment" />
+    </fragment>
+
+    <!-- 11) GestionCuentaFragment -->
+    <fragment
+        android:id="@+id/gestionCuentaFragment"
+        android:name="com.example.appentreno1.ui.gestion.GestionCuentaFragment"
+        android:label="Gestionar Cuenta"
+        tools:layout="@layout/fragment_gestion_cuenta" />
+
+    <!-- 12) (Opcional) ResumenEntrenoFragment -->
+    <fragment
+        android:id="@+id/resumenEntrenoFragment"
+        android:name="com.example.appentreno1.ui.resumen.ResumenEntrenoFragment"
+        android:label="Resumen Entreno"
+        tools:layout="@layout/fragment_resumen_entreno">
+        <action
+            android:id="@+id/action_resumenEntrenoFragment_to_gestionCuentaFragment"
+            app:destination="@id/gestionCuentaFragment" />
+    </fragment>
+
+    <!-- 13) DetalleEjercicioFragment (recibe ejercicioId: Long) -->
+    <fragment
+        android:id="@+id/detalleEjercicioFragment"
+        android:name="com.example.appentreno1.ui.entreno.DetalleEjercicioFragment"
+        android:label="Detalle Ejercicio"
+        tools:layout="@layout/fragment_detalle_ejercicio">
+        <argument
+            android:name="ejercicioId"
+            app:argType="long" />
+    </fragment>
+</navigation>

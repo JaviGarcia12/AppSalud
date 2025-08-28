@@ -1,0 +1,173 @@
+<resources>
+    <string name="app_name">FitMind</string>
+
+    <string name="nombre_label">Nombre</string>
+    <string name="nombre_hint">Introduce tu nombre</string>
+
+    <string name="edad_label">Edad</string>
+    <string name="edad_hint">Introduce tu edad</string>
+
+    <string name="altura_label">Altura (cm)</string>
+    <string name="altura_hint">Introduce tu altura</string>
+
+    <string name="peso_label">Peso (kg)</string>
+    <string name="peso_hint">Introduce tu peso</string>
+
+    <string name="objetivo_label">Objetivo</string>
+
+
+    <string name="guardar_button">Guardar</string>
+
+        <string name="preview_image">Vista previa de la foto</string>
+
+
+    <!-- Rutinas -->
+    <string name="agregar_rutina">Agregar rutina</string>
+
+    <!-- Días -->
+    <string name="nombre_dia">Nombre del día</string>
+    <string name="agregar_dia">Agregar día</string>
+
+    <!-- Ejercicios -->
+    <string name="nombre_ejercicio">Nombre del ejercicio</string>
+    <string name="descripcion_ejercicio">Descripción del ejercicio</string>
+    <string name="agregar_ejercicio">Agregar ejercicio</string>
+
+    <!-- Series -->
+    <string name="peso_serie">Peso (kg)</string>
+    <string name="repeticiones_serie">Repeticiones</string>
+    <string name="intensidad_serie">Intensidad</string>
+    <string name="agregar_serie">Agregar serie</string>
+
+    <!-- Actividad Física -->
+    <string name="agregar_actividad">Agregar actividad</string>
+
+    <!-- Comidas / Nutrición -->
+    <string name="nombre_comida">Nombre de la comida</string>
+    <string name="calorias">Calorías</string>
+    <string name="macros_ejemplo">Macros (H,P,G)</string>
+    <string name="agregar_comida">Agregar comida</string>
+
+    <!-- Algunos textos genéricos de ejemplo para los detalles de Rutina -->
+    <string name="detalle_rutina">Detalle: %1$d días&#10;%2$d ejercicios</string>
+
+    <!-- Mensajes comunes -->
+    <string name="error_texto_vacio">Por favor completa todos los campos correctamente.</string>
+    <string name="texto_eliminar">Desliza para eliminar</string>
+
+    <string-array name="tipos_rutina_array">
+    <item>Personalizada</item>
+    <item>PPL</item>
+    <item>Torso-Pierna</item>
+    <item>FullBody</item>
+    </string-array>
+
+
+
+
+        <!-- ... tus otras cadenas ... -->
+
+        <!-- Opciones para el Spinner de Objetivo -->
+        <string-array name="objetivos_array">
+            <item>Perder peso</item>
+            <item>Ganar músculo</item>
+            <item>Mantener peso</item>
+        </string-array>
+
+
+    <string-array name="array_sexo">
+        <item>Hombre</item>     <!-- índice 0: “H” -->
+        <item>Mujer</item>      <!-- índice 1: “M” -->
+    </string-array>
+
+    <!-- Spinner Nivel de Actividad -->
+    <!-- Supongamos cinco niveles; guardamos el índice en UsuarioEntity -->
+    <string-array name="array_nivel_actividad">
+        <item>Sedentario</item>       <!-- índice 0 -->
+        <item>Ligero</item>           <!-- índice 1 -->
+        <item>Moderado</item>         <!-- índice 2 -->
+        <item>Activo</item>           <!-- índice 3 -->
+        <item>Muy Activo</item>       <!-- índice 4 -->
+    </string-array>
+
+    <!-- Spinner Objetivo -->
+    <string-array name="array_objetivo">
+        <item>Mantener</item>  <!-- índice 0 -->
+        <item>Perder</item>    <!-- índice 1 -->
+        <item>Ganar</item>     <!-- índice 2 -->
+    </string-array>
+
+
+
+        <!-- Título que se usará en el nav_graph para el fragmento de Análisis -->
+        <string name="analizar_tecnica_titulo">Análisis de Técnica</string>
+
+        <!-- Si aún no existían estas cadenas (por ejemplo para el título de “Mis Rutinas”) … -->
+        <string name="mis_rutinas_titulo">Mis Rutinas</string>
+        <string name="dias_rutina_titulo">Días de Rutina</string>
+        <string name="ejercicios_titulo">Ejercicios del Día</string>
+        <string name="series_titulo">Series del Ejercicio</string>
+        <!-- etc… añade aquí cualquier otra cadena que use tu nav_graph o layouts -->
+
+    <string-array name="ejercicios_tecnica_array">
+        <item>Sentadilla</item>
+        <item>Dominadas</item>
+        <item>Press Militar</item>
+        <item>Zancadas</item>
+        <item>Flexiones</item>
+    </string-array>
+
+
+
+    <string-array name="tipos_ejercicio_array">
+        <item>Fuerza</item>
+        <item>Cardio</item>
+        <item>Flexibilidad</item>
+
+    </string-array>
+
+
+
+
+        <string name="colocate_perfil">Colócate de perfil</string>
+        <string name="colocate_frente">Colócate de frente</string>
+        <string name="analizando">Analizando…</string>
+        <string name="analizando_segundos">Analizando… %1$d s</string>
+        <string name="iniciar_analisis">Iniciar Análisis</string>
+        <string name="flip_camera">Alternar cámara</string>
+        <string name="navegar_nutricion">Ir a Nutrición</string>
+        <string name="navegar_actividad">Ir a Actividad Física</string>
+        <string name="selecciona_ejercicio">Selecciona un ejercicio primero</string>
+        <string name="acercate_detectar">Acércate para que te detecte</string>
+
+
+
+
+        <string name="title_entrenamiento">Entrenamiento</string>
+
+        <string name="title_actividad_fisica">Actividad Física</string>
+        <string name="no_hay_rutinas">No tienes rutinas aún</string>
+
+
+
+        <!-- Nutrición -->
+        <string name="title_nutricion">Nutrición</string>
+        <string name="tomar_foto">Tomar Foto</string>
+        <string name="historial_comidas_hoy">Historial de comidas de hoy</string>
+        <string name="no_hay_comidas">No hay comidas registradas hoy.</string>
+
+
+    <string name="title_comidas">Comidas</string>
+    <string name="no_hay_comidas_hoy">No hay comidas registradas hoy.</string>
+    <string name="tomar_foto_plato">Tomar foto de plato</string>q
+    <string name="ver_historial_comidas">Ver historial de comidas</string>
+
+
+
+    <string name="foto_comida">Foto de la comida</string>
+    <string name="eliminar_comida">Eliminar comida</string>
+
+
+
+
+</resources>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- app/src/main/res/layout/dialog_crear_rutina.xml -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="24dp">
+
+    <!-- 1) Campo de texto para el nombre de la rutina -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/tilNombreRutinaDialog"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nombre de la rutina"
+        android:layout_marginBottom="16dp">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etNombreRutinaDialog"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textPersonName"
+            android:drawableStart="@drawable/ic_baseline_fitness_center_24"
+            android:drawablePadding="8dp"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- 2) Etiqueta para el Spinner de tipo de rutina -->
+    <TextView
+        android:id="@+id/tvTipoRutinaLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tipo de rutina"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- 3) Spinner con las opciones “Personalizada”, “PPL”, “Torso-Pierna”, “FullBody” -->
+    <Spinner
+        android:id="@+id/spinnerTipoRutinaDialog"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:entries="@array/tipos_rutina_array" />
+
+</LinearLayout>

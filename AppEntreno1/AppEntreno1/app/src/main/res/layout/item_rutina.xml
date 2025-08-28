@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="4dp"
+    android:foreground="?attr/selectableItemBackground">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- 1) Nombre de la rutina -->
+        <TextView
+            android:id="@+id/tvNombreRutina"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Nombre de la Rutina"
+            android:textSize="18sp"
+            android:textColor="@android:color/black"
+            android:textStyle="bold"
+            android:ellipsize="end"
+            android:maxLines="1"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- 2) Fecha de última modificación -->
+        <TextView
+            android:id="@+id/tvFechaRutina"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Última modificación: 03/06/2025"
+            android:textSize="12sp"
+            android:textColor="@android:color/darker_gray"
+            android:layout_marginTop="4dp"
+            app:layout_constraintTop_toBottomOf="@id/tvNombreRutina"
+            app:layout_constraintStart_toStartOf="@id/tvNombreRutina"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- 3) Días de la rutina -->
+        <TextView
+            android:id="@+id/tvDiasRutina"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Días: Lunes, Miércoles, Viernes"
+            android:textSize="14sp"
+            android:textColor="@android:color/black"
+            android:layout_marginTop="4dp"
+            app:layout_constraintTop_toBottomOf="@id/tvFechaRutina"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

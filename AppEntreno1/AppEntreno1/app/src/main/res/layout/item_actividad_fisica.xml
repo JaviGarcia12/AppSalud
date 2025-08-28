@@ -1,0 +1,33 @@
+<!-- app/src/main/res/layout/item_actividad_fisica.xml -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <TextView
+        android:id="@+id/tvFechaActividad"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="01/01/2023 12:00"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+
+    <TextView
+        android:id="@+id/tvPasos"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pasos: 0"
+        android:textSize="14sp"
+        android:layout_marginTop="4dp"/>
+
+    <TextView
+        android:id="@+id/tvPulsaciones"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pulso: 0"
+        android:textSize="14sp"
+        android:layout_marginTop="2dp"/>
+</LinearLayout>

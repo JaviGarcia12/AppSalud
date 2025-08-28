@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Ítem “Rutinas” (pantalla principal) -->
+    <item
+        android:id="@+id/rutinasFragment"
+        android:icon="@drawable/ic_baseline_fitness_center_24"
+        android:title="@string/mis_rutinas_titulo" />
+
+    <!-- Ítem “Nutrición” -->
+    <item
+        android:id="@+id/nutricionFragment"
+        android:icon="@drawable/ic_baseline_restaurant_24"
+        android:title="@string/title_nutricion" />
+
+    <!-- Ítem “Actividad Física” -->
+    <item
+        android:id="@+id/actividadFisicaFragment"
+        android:icon="@drawable/ic_baseline_directions_run_24"
+        android:title="@string/title_actividad_fisica" />
+
+</menu>

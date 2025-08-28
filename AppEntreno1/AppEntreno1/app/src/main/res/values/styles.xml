@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- ==================================================== -->
+    <!-- 1) TEMA PRINCIPAL: HEREDA de MaterialComponents para
+         que AAPT importe los estilos Widget.MaterialComponents.* -->
+    <style name="Theme.AppEntreno1" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Colores primarios y variantes -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorSecondaryVariant">@color/teal_700</item>
+
+        <!-- Fondo de la ventana -->
+        <item name="android:colorBackground">@color/white</item>
+
+        <!-- Barra de estado -->
+        <item name="android:statusBarColor">@color/purple_700</item>
+
+        <!-- Colores de texto / surface / divider -->
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorOnSecondary">@color/colorOnPrimary</item>
+        <item name="colorSurface">@color/colorSurface</item>
+        <item name="dividerColor">@color/colorDivider</item>
+
+        <!-- Color de texto principal -->
+        <item name="android:textColorPrimary">@color/colorOnBackground</item>
+    </style>
+    <!-- ==================================================== -->
+
+
+    <!-- ==================================================== -->
+    <!-- 2) ESTILOS AUXILIARES (PinKey, PinDigitStyle, CirclePin) -->
+    <style name="PinKey" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_width">72dp</item>
+        <item name="android:layout_height">72dp</item>
+        <item name="android:layout_margin">8dp</item>
+        <item name="android:insetLeft">0dp</item>
+        <item name="android:insetRight">0dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:textSize">24sp</item>
+        <item name="cornerRadius">36dp</item>
+    </style>
+
+    <style name="PinDigitStyle">
+        <item name="android:layout_width">60dp</item>
+        <item name="android:layout_height">60dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:letterSpacing">0.2</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:focusable">true</item>
+        <item name="android:focusableInTouchMode">true</item>
+        <item name="android:cursorVisible">false</item>
+        <item name="android:backgroundTint">@null</item>
+        <item name="android:padding">0dp</item>
+    </style>
+
+    <style name="CirclePin">
+        <item name="android:layout_width">16dp</item>
+        <item name="android:layout_height">16dp</item>
+        <item name="android:layout_margin">8dp</item>
+        <item name="android:background">@drawable/circle_empty</item>
+    </style>
+
+
+    <!-- ==================================================== -->
+    <!-- 3) ESTILO para el CircularProgressIndicator (MyCircularProgress) -->
+
+
+
+</resources>

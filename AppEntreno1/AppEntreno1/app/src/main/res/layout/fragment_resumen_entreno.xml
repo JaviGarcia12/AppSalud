@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/tvPorcentajeEntreno"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Entreno: 0%"
+        android:textSize="18sp"
+        android:layout_marginBottom="12dp" />
+
+    <TextView
+        android:id="@+id/tvPorcentajeComidas"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Comidas: 0%"
+        android:textSize="18sp"
+        android:layout_marginBottom="12dp" />
+
+    <TextView
+        android:id="@+id/tvPasosTotales"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Pasos esta semana: 0"
+        android:textSize="18sp" />
+</LinearLayout>

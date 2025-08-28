@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Fondo: lunch_dining -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M21,3H3c-1.1,0 -2,0.9 -2,2v3c0,0.55 0.45,1 1,1h2v8c0,1.1 0.9,2 2,2h12c1.1,0 2,-0.9 2,-2v-8h2c0.55,0 1,-0.45 1,-1V5c0,-1.1 -0.9,-2 -2,-2zM4,8V5h16v3H4z" />
+    <!-- Check superpuesto -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M9.5,13.5l-2.5,-2.5 -1.06,1.06 3.56,3.56 6.06,-6.06 -1.06,-1.06z"/>
+</vector>

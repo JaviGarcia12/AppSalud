@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_entrenamiento"
+        android:icon="@drawable/bg_circle_semitransp"
+        android:title="Entrenamiento" />
+    <item
+        android:id="@+id/nav_nutricion"
+        android:icon="@drawable/bg_circle_semitransp"
+        android:title="Nutrición" />
+</menu>

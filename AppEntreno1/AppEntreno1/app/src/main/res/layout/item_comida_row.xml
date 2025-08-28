@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/itemComidaRoot"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="12dp">
+
+    <!-- Nombre del plato -->
+    <TextView
+        android:id="@+id/tvNombreComida"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Nombre de la comida"
+        android:textSize="16sp"
+        android:textColor="@android:color/black"
+        android:maxLines="1"
+        android:ellipsize="end"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="@+id/tvCalorias"
+        app:layout_constraintEnd_toStartOf="@id/tvCalorias"
+        app:layout_constraintHorizontal_bias="0" />
+
+    <!-- Calorías -->
+    <TextView
+        android:id="@+id/tvCalorias"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="123 kcal"
+        android:textSize="14sp"
+        android:textColor="@android:color/darker_gray"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBaseline_toBaselineOf="@id/tvNombreComida" />
+
+    <!-- Macros (Carbohidratos, Proteínas, Grasas) -->
+    <TextView
+        android:id="@+id/tvMacros"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="C: 30g  P: 10g  G: 5g"
+        android:textSize="12sp"
+        android:textColor="@android:color/darker_gray"
+        app:layout_constraintStart_toStartOf="@id/tvNombreComida"
+        app:layout_constraintTop_toBottomOf="@id/tvNombreComida"
+        app:layout_constraintEnd_toEndOf="@id/tvCalorias"
+        android:layout_marginTop="4dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

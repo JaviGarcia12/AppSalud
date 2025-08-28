@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <!-- Nombre del ejercicio -->
+    <TextView
+        android:id="@+id/tvNombreEjercicio"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sentadilla"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <!-- Aquí mostramos la recomendación (puede ocupar varias líneas) -->
+    <TextView
+        android:id="@+id/tvRecomendacionEj"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Recomendación aparecerá aquí"
+        android:textSize="14sp"
+        android:layout_marginTop="4dp"
+        android:textColor="@color/gray_dark" />
+
+    <!-- Resto del diseño (p.ej., botón para ver series, etc.) -->
+</LinearLayout>

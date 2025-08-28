@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores base del tema claro -->
+    <color name="purple_200">#BB86FC</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+
+    <!-- Texto -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Fondo general -->
+    <color name="background_light">#FAFAFA</color>
+
+    <!-- Neutros y bordes -->
+    <color name="grey_light">#E0E0E0</color>
+    <color name="grey_medium">#BDBDBD</color>
+
+    <color name="gray_300">#D3D3D3</color>
+
+
+    <!-- Personalizados para tarjetas -->
+    <color name="card_stroke">#D1C4E9</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="red_500">#f44336</color>
+    <color name="red_700">#d32f2f</color>
+    <color name="green_700">#388E3C</color>
+
+    <!-- Theme primary colors -->
+    <color name="colorPrimary">#6200EE</color>
+    <color name="colorPrimaryDark">#3700B3</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+
+    <!-- Texto principal (titulares, labels) -->
+    <color name="colorPrimaryText">#212121</color>
+
+    <!-- Texto secundario -->
+    <color name="colorSecondaryText">#757575</color>
+
+    <!-- Color de acento/secondary (botones, métricas destacadas) -->
+    <color name="accent">#03DAC5</color>
+
+    <!-- Líneas divisorias, separadores -->
+    <color name="divider">#BDBDBD</color>
+
+    <!-- Brand colors adicionales -->
+    <color name="colorPrimaryVariant">#5472d3</color>
+    <color name="colorAccent">#FFC107</color>
+
+    <!-- Surfaces & backgrounds -->
+    <color name="colorBackground">#FAFAFA</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorDivider">#BDBDBD</color>
+
+    <!-- Text & icons -->
+    <color name="colorOnBackground">#212121</color>
+    <color name="colorOnSurface">#424242</color>
+    <color name="green_600">#43A047</color>
+    <color name="green_200">#A5D6A7</color>
+    <color name="blue_500">#2196F3</color>
+    <color name="blue_200">#90CAF9</color>
+
+    <color name="teal_900">#004d40</color>
+    <color name="gray_700">#616161</color>
+
+    <color name="gray_light">#EEEEEE</color>
+    <color name="orange_500">#FF9800</color>
+
+    <color name="gray_dark">#A9A9A9</color>
+
+    <color name="backgroundLight">#F5F5F5</color> <!-- gris muy claro -->
+
+</resources>
